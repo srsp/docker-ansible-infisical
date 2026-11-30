@@ -23,7 +23,8 @@ docker pull srsp/ansible-infisical
 ## Developers
 This image uses `srsp/ansible` as base image and adds the latest `infisical` CLI from the
 Infisical apt repository. Dependabot bumps the base image; each bump is merged automatically,
-tagged with the Ansible version and published to Docker Hub.
+tagged with the Ansible version and published to Docker Hub. Published images use OCI `zstd`
+layer compression (requiring Docker >= 23 or containerd >= 1.5).
 
 ### Build
 
